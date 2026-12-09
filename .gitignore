@@ -1,0 +1,29 @@
+# MATLAB temporary and compiled files
+*.asv
+*.m~
+*.mex*
+*.slxc
+slprj/
+# Generated examples and local data
+examples/generated/
+data/
+outputs/
+results/
+*.tif
+*.tiff
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.aux.xml
+*.ovr
+*.mat
+*_MTL.txt
+# Editor and OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
